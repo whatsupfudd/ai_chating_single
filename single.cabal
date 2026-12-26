@@ -32,6 +32,7 @@ library
       DB.Connect
       DB.Opers
       HttpSup.CorsPolicy
+      Logic.Daemon
       Logic.Ingest
       MainLogic
       Options
@@ -50,17 +51,27 @@ library
   build-depends:
       aeson
     , base >=4.7 && <5
+    , base16-bytestring
     , bytestring
+    , containers
+    , cryptohash-sha256
     , directory
     , filepath
     , gitrev
+    , http-client
+    , http-client-tls
+    , http-types
     , mtl
+    , network
+    , network-uri
     , optparse-applicative
+    , process
     , tagsoup
     , text
     , time
     , unix
     , vector
+    , websockets
     , yaml
   default-language: Haskell2010
 
@@ -78,18 +89,28 @@ executable single
   build-depends:
       aeson
     , base >=4.7 && <5
+    , base16-bytestring
     , bytestring
+    , containers
+    , cryptohash-sha256
     , directory
     , filepath
     , gitrev
+    , http-client
+    , http-client-tls
+    , http-types
     , mtl
+    , network
+    , network-uri
     , optparse-applicative
+    , process
     , single
     , tagsoup
     , text
     , time
     , unix
     , vector
+    , websockets
     , yaml
   default-language: Haskell2010
 
@@ -108,17 +129,27 @@ test-suite single-test
   build-depends:
       aeson
     , base >=4.7 && <5
+    , base16-bytestring
     , bytestring
+    , containers
+    , cryptohash-sha256
     , directory
     , filepath
     , gitrev
+    , http-client
+    , http-client-tls
+    , http-types
     , mtl
+    , network
+    , network-uri
     , optparse-applicative
+    , process
     , single
     , tagsoup
     , text
     , time
     , unix
     , vector
+    , websockets
     , yaml
   default-language: Haskell2010
